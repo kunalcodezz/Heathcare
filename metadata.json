@@ -1,0 +1,6 @@
+{
+  "name": "Source-Verified Clinical Copilot",
+  "description": "Other tools summarize records. We prove every sentence. Source-verified clinical summarization, conflict detection, missing-info rules, and abstention-safe Q&A on synthetic medical records.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
